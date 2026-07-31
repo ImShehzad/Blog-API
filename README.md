@@ -180,5 +180,5 @@ uvicorn main:app --reload
 # 👨‍💻 Author
 
 **Muhammad Shehzad**  
-Software Engineering Student | Backend Developer  
-FastAPI | PostgreSQL | SQLAlchemy
+Software Engineer
+Backend Developer | FastAPI | PostgreSQL | SQLAlchemy
